@@ -1,6 +1,6 @@
 # Hi, I'm Nurislom 👋
  
-I'm based in Tashkent, Uzbekistan, and I'm interested in **Data Analytics**, **Data Engineering** and **AI Engineering**. I like turning raw data into clear answers and building AI tools that solve practical problems.
+I'm from 🇺🇿Uzbekistan, and I'm interested in **Data Analytics**, **Data Engineering** and **AI Engineering**. I like turning raw data into clear answers and building AI tools that solve practical problems.
 
 ## 📜 Certificates
  
