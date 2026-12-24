@@ -12,7 +12,7 @@ I'm based in Tashkent, Uzbekistan, and I'm interested in **Data Analytics**, **D
  
 | Certificate | Issuer | Date | Link |
 |---|---|---|---|
-| Data Analytics | Ustoz AI | Dec 2026 | [Verify](https://ustoz.ai/certificate/verify?id=185782) |
+| Data Analytics | Yoshlar Ishlari Agentligi | Dec 2026 | [Verify](https://ustoz.ai/certificate/verify?id=185782) |
 | Database Structures and Management with MySQL | Meta (Coursera) | Nov 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/BSW8U88CTKD4) |
 | Programming for Everybody (Getting Started with Python) | University of Michigan (Coursera) | Oct 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/3PNLIJKR0V3R) |
 | Data Analysis and Visualization with Power BI | Microsoft (Coursera) | Dec 2026 | [Verify](https://www.coursera.org/account/accomplishments/verify/32EIPYYWHSOY) |
