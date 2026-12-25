@@ -2,8 +2,6 @@
  
 I'm from 🇺🇿Uzbekistan, and I'm interested in **Data Analytics**, **Data Engineering** and **AI Engineering**. I like turning raw data into clear answers and building AI tools that solve practical problems.
 
-## 📜 Certificates
- 
 | Certificate | Issuer | Date | Link |
 |---|---|---|---|
 | Data Analytics | Yoshlar Ishlari Agentligi | Dec 2026 | [Verify](https://ustoz.ai/certificate/verify?id=185782) |
